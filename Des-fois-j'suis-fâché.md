@@ -1,10 +1,10 @@
-###  Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
+###Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
 
-J'veux détruire les poèmes et
+Dans _Des fois j'suis fâché_, le joueur a un gun qui tire des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle.
 
-"_You shoot all the personne ! Is equitable with tout le monde !_
+> _You shoot all the personne ! Is equitable with tout le monde !_
 
-_But for me, Kirk,_
+> _But for me, Kirk,_
 
 _Every balle que je mets dans le fusil,_
 
