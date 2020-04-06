@@ -1,6 +1,8 @@
 ###Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
 
-Dans _Des fois j'suis fâché_, tu es dans ton musée à toi. Tu as un gun qui tire des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle. Chaque gun est un poème différent. À toi de voir si tu décides de créer ou de détruire. De toute façon ça revient au même.
+Dans _Des fois j'suis fâché_, tu es dans ton musée à toi. Tu as un gun qui prononce des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle. Chaque gun est un poème différent. À toi de voir si tu décides de créer ou de détruire. 
+
+De toute façon ça revient au même.
 
 > _You shoot all the personne ! Is equitable with tout le monde !_<br>
 > _But for me, Kirk,_<br>
