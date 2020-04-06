@@ -14,4 +14,9 @@ De toute façon ça revient au même.
 > _I imagine that you don’t kill children._<br>
 > _Yes, yes, I kill children. No problème. Is like Pigeon, you know._<br>
 
-https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache.png
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache.png)
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache%20(2).png)
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache%20(3).png)
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache%20(4).png)
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache%20(5).png)
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache%20(6).png)
