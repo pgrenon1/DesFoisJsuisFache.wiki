@@ -1,21 +1,21 @@
 ###  Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
 
+J'veux détruire les poèmes et
 
+"_You shoot all the personne ! Is equitable with tout le monde !_
 
-"You shoot all the personne ! Is equitable with tout le monde !
+_But for me, Kirk,_
 
-But for me, Kirk,
+_Every balle que je mets dans le fusil,_
 
-Every balle que je mets dans le fusil,
+_Is like a poème._
 
-Is like a poème.
+_And I shoot a poème to the people and it is the précision of my poème qui tue les gens et c’est pour ça que my photos is fantastic._
 
-And I shoot a poème to the people and it is the précision of my poème qui tue les gens et c’est pour ça que my photos is fantastic.
+_And tell me, Nihad, you shoot everybody._
 
-And tell me, Nihad, you shoot everybody.
+_No Kirk, not everybody…_
 
-No Kirk, not everybody…
+_I imagine that you don’t kill children._
 
-I imagine that you don’t kill children.
-
-Yes, yes, I kill children. No problème. Is like Pigeon, you know."
+_Yes, yes, I kill children. No problème. Is like Pigeon, you know._"
