@@ -4,6 +4,7 @@ Dans _Des fois j'suis fâché_, tu es dans ton musée à toi. Tu as un gun qui p
 
 De toute façon ça revient au même.
 
+
 > _You shoot all the personne ! Is equitable with tout le monde !_<br>
 > _But for me, Kirk,_<br>
 > _Every balle que je mets dans le fusil,_<br>
