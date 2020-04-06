@@ -2,7 +2,7 @@
 
 Dans _Des fois j'suis fâché_, le joueur a un gun qui tire des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle.
 
-> _You shoot all the personne ! Is equitable with tout le monde !_\n
+> _You shoot all the personne ! Is equitable with tout le monde !_<br>
 > _But for me, Kirk,_
 > _Every balle que je mets dans le fusil,_
 > _Is like a poème._
