@@ -1,13 +1,13 @@
 ###Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
 
-Dans _Des fois j'suis fâché_, le joueur a un gun qui tire des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle.
+Dans _Des fois j'suis fâché_, le joueur a un gun qui tire des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle. 
 
 > _You shoot all the personne ! Is equitable with tout le monde !_<br>
-> _But for me, Kirk,_
-> _Every balle que je mets dans le fusil,_
-> _Is like a poème._
-> _And I shoot a poème to the people and it is the précision of my poème qui tue les gens et c’est pour ça que my photos is fantastic._
-> _And tell me, Nihad, you shoot everybody._
-> _No Kirk, not everybody…_
-> _I imagine that you don’t kill children._
-> _Yes, yes, I kill children. No problème. Is like Pigeon, you know._
+> _But for me, Kirk,_<br>
+> _Every balle que je mets dans le fusil,_<br>
+> _Is like a poème._<br>
+> _And I shoot a poème to the people and it is the précision of my poème qui tue les gens et c’est pour ça que my photos is fantastic._<br>
+> _And tell me, Nihad, you shoot everybody._<br>
+> _No Kirk, not everybody…_<br>
+> _I imagine that you don’t kill children._<br>
+> _Yes, yes, I kill children. No problème. Is like Pigeon, you know._<br>
