@@ -1,0 +1,7 @@
+J'sais pas pourquoi je fait ce jeu. Ben, je sais pourquoi je le fait, mais je sais pas pourquoi je fait celui-là en particulier. J'pense que y a certainement qqch de deep, mais en même temps j'm'en fou un peu. J'ai passé ben trop de temps à trouver toute beau pis toute poétique pis toute analyser pour que toute sois subversif et intéressant. 
+
+Là t'as juste un gun.
+Le gun tire des mots. C'est des projecteurs faites avec un asset de Decal. C'est quand même chiant parce que ça veut dire que je peux pas juste projeter du text, faut que ce soit des images. Alors dans le projet il y a une multitude de .png de chaque mot de chaque poème.
+Pis le gun il _dit_ le mot. Ça c'est compliqué parce que ya fallut faire un programme qui ping l'API de Microsoft pour du Text-To-Speech. Alors entre le délai du ping et le fait que le jeu doit se jouer dans un browser, j'pouvais pas pas vraiment me permettre de faire des live queries avec les mots qui auraient été input par le/la joueur/se.
+
+Je sais pas c'est quoi l'analogie que le/la joueur/se va faire avec tout ça. TBH ça me dérange pas. Ya peut-être qqch à faire avec _la violence dans les jeux_ mais ça c'est plate. Pour vrai, j'aime juste le clash. La grosse différence qu'il y a entre la guerre pis la poésie. Mais faites-en vraiment ce que vous voulez, de toute façon ça existe pas les bonnes métaphores.
