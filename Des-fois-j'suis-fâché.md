@@ -1,4 +1,4 @@
-# Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
+###  Des fois j'suis fâché et j'ai juste le gout de shooter des mots sur un mur avec un shotgun.
 
 "You shoot all the personne ! Is equitable with tout le monde !
 
