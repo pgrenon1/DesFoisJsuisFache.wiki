@@ -3,7 +3,6 @@
 Dans _Des fois j'suis fâché_, tu es dans ton musée à toi. Tu as un gun qui prononce des mots choisis parmis les textes de poètes québécois du 17e, 18e et 19e siècle. Chaque gun est un poème différent. À toi de voir si tu décides de créer ou de détruire. 
 
 De toute façon ça revient au même.
-<br>
 
 > _You shoot all the personne ! Is equitable with tout le monde !_<br>
 > _But for me, Kirk,_<br>
@@ -15,3 +14,4 @@ De toute façon ça revient au même.
 > _I imagine that you don’t kill children._<br>
 > _Yes, yes, I kill children. No problème. Is like Pigeon, you know._<br>
 
+https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Media/DesFoisJsuisFache.png
