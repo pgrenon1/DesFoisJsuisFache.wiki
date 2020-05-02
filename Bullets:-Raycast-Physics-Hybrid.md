@@ -4,3 +4,4 @@ Le problème avec les collisions des Unity, c'est que si d'une frame à l'autre,
 
 Avec cette nouvelle technique, ça devient de plus en plus stressant d'être obligé de faire ce jeu dans un browser. Mais après quelques tests, ça a l'air pas pire pentoute!
 
+![](https://github.com/pgrenon1/DesFoisJsuisFache/blob/master/Assets/HybridCollision-export.png)
